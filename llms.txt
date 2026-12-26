@@ -40,3 +40,6 @@ A cited field guide (311 sources, about 34,404 words) to how music festivals wor
 - Does Glastonbury make a profit? Yes. Glastonbury reported revenue of £68.4 million and profit of £5.9 million for 2024, per Companies House filings reported by DJ Mag, after record losses in 2020 and 2021.
 - How much does it cost to go to a music festival? One financial planner estimated $800 to $3,000 for a US festival trip in 2024, including ticket, travel, lodging and food. A 2024 Opinium poll found 65% of UK adults think festivals are becoming too expensive.
 - Is Boston Calling coming back in 2027? Possibly, but it is not confirmed. There was no Boston Calling in 2026, and in June 2025 organizers announced a return for June 4-6, 2027, but as of October 2026 they had not confirmed that edition and Axios Boston reported the festival's future "in doubt" with organizers silent.
+
+## Search data
+- Every passage with its heading, link and plain text: https://wristband.cold.fyi/finds.json

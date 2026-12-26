@@ -1,0 +1,72 @@
+{
+ "name": "The Wristband",
+ "titles": {},
+ "noticed": [
+  [
+   "I can't get it off",
+   "/wristbands/#why-are-some-festival-wristbands-impossible-to-take-off"
+  ],
+  [
+   "There's $11 left on it",
+   "/wristbands/#what-happens-to-money-left-on-a-festival-wristband"
+  ],
+  [
+   "They dropped the lineup and I bought it",
+   "/selling/#why-is-the-lineup-announcement-such-a-big-deal"
+  ],
+  [
+   "Tiny names at the bottom",
+   "/lineup/#why-are-some-names-bigger-on-the-poster"
+  ],
+  [
+   "It's the same headliner everywhere",
+   "/lineup/#what-is-a-radius-clause"
+  ],
+  [
+   "There's a gap in front of the stage",
+   "/build/#why-is-there-a-gap-between-the-crowd-and-the-stage"
+  ],
+  [
+   "A field of abandoned tents",
+   "/camping/#what-happens-to-tents-left-at-festivals"
+  ],
+  [
+   "Is this too crowded?",
+   "/safety/#how-many-people-per-square-meter-is-dangerous"
+  ],
+  [
+   "There's no Glastonbury this year",
+   "/season/#why-is-there-no-glastonbury-in-2026"
+  ],
+  [
+   "The island one",
+   "/money/#what-happened-to-fyre-festival"
+  ],
+  [
+   "How many toilets is enough?",
+   "/build/#how-many-toilets-does-a-festival-need"
+  ],
+  [
+   "He plugged in and they booed",
+   "/history/#what-happened-when-dylan-went-electric-at-newport"
+  ]
+ ],
+ "headings": {},
+ "also": {},
+ "nextdoor": {
+  "lineup": [
+   {
+    "at": "why-are-some-names-bigger-on-the-poster",
+    "name": "The Flyer",
+    "url": "https://flyer.cold.fyi/street/#who-decides-the-font-size-on-a-festival-lineup-poster",
+    "text": "Who decides the font size on a festival lineup poster?"
+   },
+   {
+    "at": "what-is-a-radius-clause",
+    "name": "The Run",
+    "url": "https://run.cold.fyi/basics/#what-is-a-radius-clause",
+    "text": "What is a radius clause?"
+   }
+  ]
+ }
+}
