@@ -1,0 +1,12 @@
+/* readable text: 4.5 to 1 or better */
+@media(prefers-color-scheme:light){:root:not([data-theme="dark"]) :is(.px-note,.px-note a){color:#6e696f;opacity:1}}:root[data-theme="light"] :is(.px-note,.px-note a){color:#6e696f;opacity:1}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) :is(.px-note,.px-note a){color:#7e778f;opacity:1}}:root[data-theme="dark"] :is(.px-note,.px-note a){color:#7e778f;opacity:1}
+@media(prefers-color-scheme:light){:root:root:not([data-theme="dark"]) main .dhead{color:#cc3e15}}:root[data-theme="light"] .dhead{color:#cc3e15}
+@media(prefers-color-scheme:light){:root:not([data-theme="dark"]) .kicker{color:#cc3e15}}:root[data-theme="light"] .kicker{color:#cc3e15}
+@media(prefers-color-scheme:light){:root:not([data-theme="dark"]) [style*="ink-on-y"] .chip-n{background-color:color-mix(in srgb,var(--sc,var(--tape)),#fff 30%)}}:root[data-theme="light"] [style*="ink-on-y"] .chip-n{background-color:color-mix(in srgb,var(--sc,var(--tape)),#fff 30%)}
+@media(prefers-color-scheme:light){:root:not([data-theme="dark"]) .card:not([style*="ink-on-y"]) .chip-n{background-color:color-mix(in srgb,var(--sc,var(--tape)),#000 26%)}}:root[data-theme="light"] .card:not([style*="ink-on-y"]) .chip-n{background-color:color-mix(in srgb,var(--sc,var(--tape)),#000 26%)}
+@media(prefers-color-scheme:light){:root:not([data-theme="dark"]) .gl-list .cat{background-color:color-mix(in srgb,var(--gc,var(--tape)),#000 24%)}}:root[data-theme="light"] .gl-list .cat{background-color:color-mix(in srgb,var(--gc,var(--tape)),#000 24%)}
+@media(prefers-color-scheme:light){:root:not([data-theme="dark"]) .gl-list .cat[style*="ink-on-y"]{background-color:color-mix(in srgb,var(--gc,var(--tape)),#fff 34%)}}:root[data-theme="light"] .gl-list .cat[style*="ink-on-y"]{background-color:color-mix(in srgb,var(--gc,var(--tape)),#fff 34%)}
+@media(prefers-color-scheme:light){:root:not([data-theme="dark"]) .tape{background-color:var(--ink);color:var(--bg)}}:root[data-theme="light"] .tape{background-color:var(--ink);color:var(--bg)}
+@media(prefers-color-scheme:light){:root:root:not([data-theme="dark"]) main .dhead{color:#c23404}}:root[data-theme="light"] .dhead{color:#c23404}
+@media(prefers-color-scheme:light){:root:not([data-theme="dark"]) .foot .px-note,:root .foot .px-note a{color:#6a636b;opacity:1}}:root[data-theme="light"] .foot .px-note,:root .foot .px-note a{color:#6a636b;opacity:1}
